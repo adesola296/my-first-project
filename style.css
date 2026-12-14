@@ -1,0 +1,407 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+
+}
+
+/* *::before,
+*::after {
+  box-sizing: border-box;
+} */
+
+
+
+
+
+header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  padding: 1rem 1.5rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.nav-list ul {
+display: flex;
+list-style: none;
+margin: 0;
+padding: 0;
+gap: 25px;
+}
+
+.nav-list a{
+text-decoration: none;
+color: #333;
+font-weight: 500;
+}
+
+.nav-list a:hover {
+    color:  #007bff;
+}
+
+/* .card1{
+    background-color: #ade25d;
+    border-radius: 15px;
+    padding: 30;
+    margin: 100px;
+    border:1px solid rgb(94, 92, 92);
+} */
+
+/* Home section */
+.home-section{
+    background: linear-gradient(rgba(0, 0, 0, 0.7)), url(images/car1.jpg) center/cover no-repeat;
+    color: #ffff;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 50px;
+
+}
+
+span {
+    color: #007bff;
+}
+
+.home-button{
+    background-color: #007bff;
+    color: #ffff;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.home-button a{
+    text-decoration: none;
+    color: #ffff;
+}
+
+.home-button:hover {
+    background-color: #3f4d5e;
+}
+/* ABOUT US */
+
+.about-section{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-section h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.about-image,
+.about-us {
+    /* flex: 1 1 400px; side-by-side on desktop, stacks below 800p* */
+    flex: 1 1 400px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.about-us p{
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin: 0;
+    text-align: justify;
+}
+
+/* our services */
+
+.our-services {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.our-services h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.card1,
+.card2,
+.card3 {
+    flex: 1 1 300px; /* Side-by-side on desktop, stacks on mobile */
+    background-color: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+    transform: translateY(-5px);
+}
+
+.card1 h2,
+.card2 h2,
+.card3 h2 {
+    font-size: 1.5rem;
+    color: #222;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.card1 p,
+.card2 p,
+.card3 p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+    margin: 0;
+}
+
+  /* .contact-us {
+    max-width: 1100px;
+     margin: 0 auto; 
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px; 
+}   */
+
+
+/* second code for contact us */
+
+
+/* Full-width subtle background wrapper */
+/* Full-width subtle background wrapper */
+.contact-us {
+    background-color: #305371;
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+}
+
+/* Contact stays on the left, Feedback stays on the right */
+.contact,
+.feedbabk {
+    flex: 1 1 300px; /* Keeps them side-by-side down to 680px screens */
+    max-width: 530px;
+    background-color: #ffffff;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/* Section headings */
+.contact h1,
+.feedbabk h1 {
+    font-size: 2rem;
+    color: #222;
+    margin-top: 0;
+    margin-bottom: 24px;
+    text-transform: capitalize;
+}
+
+/* Contact details (Left Column) */
+.contact {
+    background-color: #007bff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically centers your contact info */
+    align-items: center;     /* Horizontally centers the flex items */
+    text-align: center;      /* Centers the text inside the heading and paragraphs */
+}
+
+
+.contact p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin: 0 0 16px 0;
+}
+
+/* Feedback form (Right Column) */
+.feedbabk form {
+    display: flex;
+    flex-direction: column;
+}
+
+.feedbabk label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 6px;
+    text-transform: capitalize;
+}
+
+.feedbabk input,
+.feedbabk textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    font-size: 1rem;
+    color: #333;
+    background-color: #fafafa;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.feedbabk textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.feedbabk input:focus,
+.feedbabk textarea:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: #222;
+}
+
+/* Submit button */
+.feedbabk button {
+    padding: 14px 20px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #222;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: capitalize;
+    transition: background-color 0.2s ease;
+}
+
+.feedbabk button:hover {
+    background-color: #444;
+}
+
+footer {
+    background-color: #222;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 0;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+    color: #cccccc;
+    text-transform: capitalize;
+}
+
+/* Base header layout */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 1rem 1.5rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Desktop nav links */
+.nav-list ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+/* Hide checkbox and hamburger on desktop */
+.menu-toggle,
+.hamburger {
+  display: none;
+}
+
+/* Mobile view (768px and below) */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    font-size: 1.75rem;
+    cursor: pointer;
+    user-select: none; 
+  }
+
+  /* Hide nav list by default on mobile */
+  .nav-list {
+    display: none;
+    width: 100%;
+    padding-top: 1rem;
+  }
+
+  
+
+  .nav-list ul {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* Reveal nav list when checkbox is checked */
+  .menu-toggle:checked ~ .nav-list {
+    display: block;
+  }
+}
+
